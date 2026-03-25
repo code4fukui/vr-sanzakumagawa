@@ -1,15 +1,25 @@
 # vr-sanzakumagawa
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-https://code4fukui.github.io/vr-sanzakumagawa/
+XR山座熊川
 
-## Features
-- 3D model of the Sanzaku River in Fukui, Japan
-- Panoramic background images
-- Supports both VR and AR modes
+**Live demo**: https://code4fukui.github.io/vr-sanzakumagawa/
 
-## Usage
-The project can be viewed in a web browser. It uses the `egvr.js` library for creating the VR/AR experience.
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`egvr.js`](https://js.sabae.cc/egvr.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-sanzakumagawa/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
